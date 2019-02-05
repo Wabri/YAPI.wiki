@@ -28,14 +28,14 @@ The easy installation of the installer:
 
 3. **Install by clone from master:**
     - Clone the repository by:
-        ```
-            git clone https://github.com/YetAnotherPackageInstaller/YAPI.git --depth 1
-        ```
+    ```
+        git clone https://github.com/YetAnotherPackageInstaller/YAPI.git --depth 1
+    ```
     - Then change directory into YAPI:
-        ```
-            cd YAPI
-        ```
+    ```
+        cd YAPI
+    ```
     - Run the installer of YAPI:
-        ```
-            ./install.sh
-        ```
+    ```
+        ./install.sh
+    ```
