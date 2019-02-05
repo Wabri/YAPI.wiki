@@ -9,7 +9,7 @@
     - [New Installer Script]()
     - [New Features]()
     - [Edit Wiki]()
-* [Contact Us](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/NewScript)
+* [Contact Us](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/ContactUs)
 
 
 ## Package Wiki Pages:
