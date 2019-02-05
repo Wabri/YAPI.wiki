@@ -1,7 +1,7 @@
 ## Main Pages:
 * [Home](https://github.com/YetAnotherPackageInstaller/YAPI/wiki)
 * [How to install the installer](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/install)
-* [License](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/License)
+* [License](https://github.com/YetAnotherPackageInstaller/YAPI/blob/master/LICENSE)
 * [Future Projects](https://github.com/YetAnotherPackageInstaller/YAPI/milestones)
 
 ## How to contribute:
