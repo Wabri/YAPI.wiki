@@ -8,6 +8,7 @@
 * [Contributions](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/Contributions)
     - [New Installer Script]()
     - [New Features]()
+    - [Edit Wiki]()
 * [Contact Us](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/NewScript)
 
 
