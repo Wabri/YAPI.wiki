@@ -6,8 +6,8 @@
 
 ## How to contribute:
 * [Contributions](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/Contributions)
-    - [New Installer Script]()
-    - [New Features]()
+    - [Add new Installer Script]()
+    - [Add new Features]()
     - [Edit Wiki]()
 * [Contact Us](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/ContactUs)
 
