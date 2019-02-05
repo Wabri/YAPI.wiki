@@ -13,7 +13,7 @@
 
 ## Docs:
 * 
-
+<!---
 ## Package Wiki Pages:
 * [Atom](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/Package-Atom)
 * [Chrome](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/Package-Chrome)
@@ -38,3 +38,4 @@
 * [Oh-my-zsh](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/Package-Oh-my-zsh)
 * [Playerctl](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/Package-Playerctl)
 * [I3-gaps](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/Package-I3-gaps)
+--->
