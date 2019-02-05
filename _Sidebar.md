@@ -5,7 +5,7 @@
 * [Future Projects](https://github.com/YetAnotherPackageInstaller/YAPI/milestones)
 
 ## How to contribute:
-* [Contributions](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/Contribution)
+* [Contributions](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/Contributions)
     - [New Installer Script]()
     - [New Features]()
 * [Contact Us](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/NewScript)
