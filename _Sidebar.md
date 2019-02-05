@@ -1,11 +1,15 @@
-Main Pages:
+## Main Pages:
 * [Home](https://github.com/YetAnotherPackageInstaller/YAPI/wiki)
 * [How to install the installer](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/install)
 * [License](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/License)
-* [Contributions](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/Contribution)
 * [Future Projects](https://github.com/YetAnotherPackageInstaller/YAPI/milestones)
 
-Package Wiki Pages:
+## How to contribute:
+* [Contributions](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/Contribution)
+* [New script](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/NewScript)
+
+
+## Package Wiki Pages:
 * [Atom](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/Package-Atom)
 * [Chrome](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/Package-Chrome)
 * [Discord](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/Package-Discord)
@@ -18,14 +22,14 @@ Package Wiki Pages:
 * [Mailspring](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/Package-Mailspring)
 * [NodeJS](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/Package-NodeJS)
 * [Nvidia Driver](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/Package-NividaDriver)
-* [Godot](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/Godot)
-* [Pycharm](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/Pycharm)
-* [Rambox](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/Package-NividaDriver)
-* [Skype](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/Skype)
-* [Slack](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/Slack)
-* [Spotify](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/Spotify)
-* [Steam](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/Steam)
-* [VirtualBox](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/VirtualBox)
-* [Oh-my-zsh](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/Oh-my-zsh)
-* [Playerctl](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/Playerctl)
-* [I3-gaps](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/I3-gaps)
+* [Godot](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/Package-Godot)
+* [Pycharm](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/Package-Pycharm)
+* [Rambox](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/Package-Rambox)
+* [Skype](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/Package-Skype)
+* [Slack](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/Package-Slack)
+* [Spotify](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/Package-Spotify)
+* [Steam](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/Package-Steam)
+* [VirtualBox](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/Package-VirtualBox)
+* [Oh-my-zsh](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/Package-Oh-my-zsh)
+* [Playerctl](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/Package-Playerctl)
+* [I3-gaps](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/Package-I3-gaps)
