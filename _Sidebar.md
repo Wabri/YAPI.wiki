@@ -11,7 +11,9 @@
 * [Contact Us](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/ContactUs)
 
 ## Docs
-* 
+* [How it works](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/HowWorks)
+* [Code](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/Code)
+    - [Modules](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/Modules)
 
 ## About this project
 * [License](https://github.com/YetAnotherPackageInstaller/YAPI/blob/master/LICENSE)
