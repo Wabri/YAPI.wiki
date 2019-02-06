@@ -10,9 +10,10 @@
     - [Edit Wiki](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/Contributions#update-wiki)
 * [Contact Us](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/ContactUs)
 
-## Docs
+## Some Docs
 * [How it works](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/HowWorks)
-* [Code](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/Code)
+* [Developer Documentation](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/DevDocs)
+    - [yapi.py](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/Yapipy)
     - [Modules](https://github.com/YetAnotherPackageInstaller/YAPI/wiki/Modules)
 
 ## About this project
